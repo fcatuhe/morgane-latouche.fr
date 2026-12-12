@@ -23,7 +23,7 @@ module Business
 
   SESSION_NAME = "Séance de réflexologie plantaire thérapeutique".freeze
   SESSION_DESCRIPTION = "Séance individuelle d'une heure, sur rendez-vous uniquement.".freeze
-  SESSION_PRICE = "70".freeze
+  SESSION_PRICE = "80".freeze
   CURRENCY = "EUR".freeze
   PRICE_RANGE = "€€".freeze
 end
